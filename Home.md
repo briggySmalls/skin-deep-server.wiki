@@ -8,5 +8,3 @@ This wiki aims to serve both editors/admins of the site and web developers. The 
 
 - Usage guides
   - Creating an article
-
-## Developers
