@@ -2,9 +2,6 @@
 
 Welcome to the wiki for the Skin Deep magazine website.
 
-This wiki aims to serve both editors/admins of the site and web developers. The contents is divided accordingly.
+Use the following table of contents to navigate the wiki's content:
 
-## Editors/admins
-
-- Usage guides
-  - Creating an article
+- [Articles](./Articles)
