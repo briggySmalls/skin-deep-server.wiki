@@ -1,14 +1,14 @@
-# Introduction
+## Introduction
 
 Articles are for online content (compared with Events or Products).
 
 Editing of articles is accessed from the admin via the **Articles** menu item in the side bar.
 
-# Creating an article
+## Creating an article
 
 The following section details how to create a new article.
 
-## Opening the editor
+### Opening the editor
 
 You can initiate creating an article a number of ways:
 
@@ -18,13 +18,13 @@ You can initiate creating an article a number of ways:
   - Navigate to all articles by clicking the **Articles** menu item in the side bar
   - Click **Add Article** next to the _Articles_ title
 
-## Content
+### Content
 
 The main content of _any_ post (not just Articles) is captured using Wordpress' new [Gutenberg](https://wordpress.org/gutenberg/) editor. All content is broken down into 'blocks' that may be combined and reordered.
 
 Content will probably be supplied almost entirely using the _Paragraph_ blocks, perhaps with a few _Heading_ and _Image_ blocks mixed in.
 
-## Attributes
+### Attributes
 
 There are some important Article attributes that are used to provide functionality on the front-end (e.g. navigation). Some attributes must be supplied for _all_ Articles. To provide these:
 
@@ -38,7 +38,7 @@ Note: Don't worry about the **Permalink** attribute (URL of the Article's web pa
 
 Note: Tags are not displayed anywhere on the site at present.
 
-### Video
+#### Video
 
 Some Articles' main content is a video, and need to styled specially. The website can be instructed to do this by configuring the following attributes:
 
@@ -54,7 +54,7 @@ The video will now:
 - Replace where the image usually appears on an Article's page with the video
 - Style the Article page appropriately for viewing videos
 
-### Magazine
+#### Magazine
 
 Some Articles will be content that was published in a print magazine. These Articles should be linked to the Product in the shop so that we can encourage readers to buy it if they like what they see. To do so:
 
