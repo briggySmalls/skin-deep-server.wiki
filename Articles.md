@@ -20,7 +20,7 @@ You can initiate creating an article a number of ways:
 
 ### Content
 
-The main content of _any_ post (not just Articles) is captured using Wordpress' new [Gutenberg](https://wordpress.org/gutenberg/) editor. All content is broken down into 'blocks' that may be combined and reordered.
+The main content of an Article is captured using Wordpress' new [Gutenberg](https://wordpress.org/gutenberg/) editor. All content is broken down into 'blocks' that may be combined and reordered.
 
 Content will probably be supplied almost entirely using the _Paragraph_ blocks, perhaps with a few _Heading_ and _Image_ blocks mixed in.
 
