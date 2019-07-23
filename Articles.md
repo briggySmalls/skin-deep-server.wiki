@@ -1,6 +1,6 @@
 ## Introduction
 
-Articles are for online content (compared with Events or Products).
+Articles are for online content (compared with Events or [Products](./Products)).
 
 Editing of articles is accessed from the admin via the **Articles** menu item in the side bar.
 
