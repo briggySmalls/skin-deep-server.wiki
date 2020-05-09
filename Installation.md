@@ -1,6 +1,6 @@
 # Installation
 
-I'm afraid these instructions will assume you are on macOS.
+I'm afraid these instructions will assume you are on macOS. Make sure you have [homebrew](https://brew.sh/) installed.
 
 ## Git
 
@@ -28,7 +28,7 @@ brew install roots/tap/trellis-cli
 
 ## Composer
 
-Bedrock uses composer to manage wordpres dependencies:
+Bedrock uses composer to manage wordpress dependencies:
 
 ```bash
 brew install composer
@@ -40,6 +40,14 @@ Sage uses yarn to manage frontend dependencies
 
 ```bash
 brew install yarn
+```
+
+## Ansible
+
+Ansible is used to interact with staging/production deployments, including fetching the database for local development:
+
+```bash
+brew install ansible
 ```
 
 ## Clone
