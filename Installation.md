@@ -44,10 +44,12 @@ brew install yarn
 
 ## Ansible
 
-Ansible is used to interact with staging/production deployments, including fetching the database for local development:
+Ansible is used to interact with staging/production deployments, including fetching the database for local development.
+
+Trellis uses an outdated version of ansible, so you'll have to install a specific version:
 
 ```bash
-brew install ansible
+pip install ansible==2.8.4
 ```
 
 ## Clone
